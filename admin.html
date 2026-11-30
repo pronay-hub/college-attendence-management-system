@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Section</title>
+    <link rel="stylesheet" href="admin.css">
+</head>
+<body>
+    <section id="side-bar">
+        <div id="logo-bar">
+            <h2 id="logo">College Attendance Management <br>System</h2>
+            <nav id="nav-bar">
+                <a class="active" href="#dashboard">Dashboard</a>
+                <a href="#students">Students</a>
+                <a href="#teachers">Teachers</a>
+                <a href="#subjects">Subjects</a>
+                <a href="#departments">Departments</a>
+                <a href="#reports">Reports</a>
+                <a href="#settings">Settings</a>
+                <a href="#logout">Logout</a>
+            </nav>
+        </div>
+    </section>
+
+    <main id="main-content">
+        <section id="dashboard" class="page-section">
+            <header class="topbar">
+                <h1>Admin Dashboard</h1>
+                <span class="admin-badge">🔐 Admin</span>
+            </header>
+            <div class="welcome">
+                <h2>Welcome, Admin 👋</h2>
+                <p>Here's an overview of your college attendance system.</p>
+            </div>
+            <div class="stats-grid">
+                <article class="stat-card"><span>👨‍🎓</span><p>Total Students</p><strong id="student-total">0</strong></article>
+                <article class="stat-card"><span>👩‍🏫</span><p>Total Teachers</p><strong id="teacher-total">0</strong></article>
+                <article class="stat-card"><span>📚</span><p>Total Subjects</p><strong id="subject-total">0</strong></article>
+                <article class="stat-card"><span>🏢</span><p>Departments</p><strong id="department-total">0</strong></article>
+            </div>
+            <div class="panel">
+                <div class="panel-heading"><div><h2>Recent Activity</h2><p>Latest changes made in this admin panel.</p></div></div>
+                <div id="activity-list" class="activity-list"><p>No activity yet.</p></div>
+            </div>
+        </section>
+
+        <section id="students" class="page-section" hidden>
+            <div class="page-heading"><div><h1>Students</h1><p>Add, update, search and remove student records.</p></div><button class="primary-btn" data-add="students">＋ Add Student</button></div>
+            <div class="toolbar"><input class="search-input" id="students-search" placeholder="Search by name, ID or department..."><span class="count-label">Total: <strong id="students-count">0</strong></span></div>
+            <div class="table-wrap"><table><thead><tr><th>Student ID</th><th>Name</th><th>Email</th><th>Department</th><th>Semester</th><th>Actions</th></tr></thead><tbody id="students-table"></tbody></table></div>
+        </section>
+
+        <section id="teachers" class="page-section" hidden>
+            <div class="page-heading"><div><h1>Teachers</h1><p>Manage teacher details and department assignments.</p></div><button class="primary-btn" data-add="teachers">＋ Add Teacher</button></div>
+            <div class="toolbar"><input class="search-input" id="teachers-search" placeholder="Search by name, ID or department..."><span class="count-label">Total: <strong id="teachers-count">0</strong></span></div>
+            <div class="table-wrap"><table><thead><tr><th>Teacher ID</th><th>Name</th><th>Email</th><th>Department</th><th>Actions</th></tr></thead><tbody id="teachers-table"></tbody></table></div>
+        </section>
+
+        <section id="subjects" class="page-section" hidden>
+            <div class="page-heading"><div><h1>Subjects</h1><p>Manage subject codes, assigned teachers and departments.</p></div><button class="primary-btn" data-add="subjects">＋ Add Subject</button></div>
+            <div class="toolbar"><input class="search-input" id="subjects-search" placeholder="Search by subject, code or teacher..."><span class="count-label">Total: <strong id="subjects-count">0</strong></span></div>
+            <div class="table-wrap"><table><thead><tr><th>Subject Code</th><th>Subject Name</th><th>Teacher</th><th>Department</th><th>Actions</th></tr></thead><tbody id="subjects-table"></tbody></table></div>
+        </section>
+
+        <section id="departments" class="page-section" hidden>
+            <div class="page-heading"><div><h1>Departments</h1><p>Create and maintain college departments.</p></div><button class="primary-btn" data-add="departments">＋ Add Department</button></div>
+            <div class="toolbar"><input class="search-input" id="departments-search" placeholder="Search departments..."><span class="count-label">Total: <strong id="departments-count">0</strong></span></div>
+            <div class="table-wrap"><table><thead><tr><th>Department Code</th><th>Department Name</th><th>Head of Department</th><th>Actions</th></tr></thead><tbody id="departments-table"></tbody></table></div>
+        </section>
+
+        <section id="reports" class="page-section" hidden>
+            <div class="page-heading"><div><h1>Attendance Reports</h1><p>View and print attendance summary records.</p></div></div>
+            <div class="panel report-panel">
+                <h2>Filter Report</h2>
+                <div class="filter-row">
+                    <label>From Date<input type="date" id="report-from"></label>
+                    <label>To Date<input type="date" id="report-to"></label>
+                    <label>Department<select id="report-department"><option value="all">All Departments</option></select></label>
+                    <button class="primary-btn" id="apply-report">Apply Filter</button>
+                    <button class="secondary-btn" id="print-report">Print Report</button>
+                </div>
+                <p id="report-message" class="success-message" hidden></p>
+            </div>
+            <div class="stats-grid report-stats">
+                <article class="stat-card"><p>Students in system</p><strong id="report-students">0</strong></article>
+                <article class="stat-card"><p>Subjects in system</p><strong id="report-subjects">0</strong></article>
+                <article class="stat-card"><p>Departments</p><strong id="report-departments">0</strong></article>
+            </div>
+            <div class="panel"><h2>Report Summary</h2><p class="muted">This demo admin panel manages sample records in your browser. Actual attendance percentages require attendance records from a database.</p><div id="report-summary"></div></div>
+        </section>
+
+        <section id="settings" class="page-section" hidden>
+            <div class="page-heading"><div><h1>Settings</h1><p>Manage basic system preferences.</p></div></div>
+            <div class="panel settings-panel">
+                <form id="settings-form">
+                    <label>College Name<input type="text" id="college-name" value="College Attendance Management System" required></label>
+                    <label>Academic Year<input type="text" id="academic-year" value="2026-2027" required></label>
+                    <label>Admin Display Name<input type="text" id="admin-name" value="Admin" required></label>
+                    <button class="primary-btn" type="submit">Save Settings</button>
+                    <p id="settings-message" class="success-message" hidden></p>
+                </form>
+            </div>
+            <div class="panel"><h2>Data Storage</h2><p class="muted">Records are saved in this browser using localStorage. They are not sent to a server or shared between different browsers/devices.</p><button class="danger-btn" id="reset-data">Reset Sample Data</button></div>
+        </section>
+
+        <section id="logout" class="page-section" hidden>
+            <div class="logout-card"><div class="logout-icon">↪</div><h1>Log Out</h1><p>Are you sure you want to leave the admin section?</p><div class="button-row"><button class="primary-btn" id="confirm-logout">Yes, Log Out</button><button class="secondary-btn" id="cancel-logout">Cancel</button></div><p id="logout-message" class="success-message" hidden></p></div>
+        </section>
+    </main>
+
+    <dialog id="record-dialog">
+        <form id="record-form" method="dialog">
+            <div class="dialog-heading"><h2 id="dialog-title">Add Record</h2><button type="button" class="close-btn" id="close-dialog" aria-label="Close">×</button></div>
+            <div id="form-fields" class="form-fields"></div>
+            <div class="button-row"><button class="primary-btn" type="submit">Save Record</button><button class="secondary-btn" type="button" id="cancel-dialog">Cancel</button></div>
+        </form>
+    </dialog>
+    <script src="admin.js"></script>
+</body>
+</html>

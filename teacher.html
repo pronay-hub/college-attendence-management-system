@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Teacher Section</title>
+    <link rel="stylesheet" href="teacher.css">
+</head>
+<body>
+    <section id="side-bar">
+        <div id="logo-bar">
+            <h2 id="logo">College Attendance Management <br>System</h2>
+            <nav id="nav-bar">
+                <a href="#dashboard">Dashboard</a>
+                <a href="#attendance">Attendance</a>
+                <a href="#students">Students</a>
+                <a href="#reports">Reports</a>
+                <a href="#profile">Profile</a>
+                <a href="#logout">Logout</a>
+            </nav>
+        </div>
+    </section>
+
+    <main id="main-content">
+        <section id="dashboard" class="page-section">
+            <div id="dashboard-header">
+                <h1>Teacher Dashboard</h1>
+                <div id="header-right"><span>🔔</span><span id="teacher-name-display">👤 Mr. Roy</span></div>
+            </div>
+            <div id="welcome-section">
+                <h2 id="welcome-heading">Good Morning, Mr. Roy 👋</h2>
+                <p>Here's your teaching and attendance overview.</p>
+            </div>
+            <div class="stats-grid">
+                <article class="stat-card"><span>👨‍🎓</span><p>Total Students</p><strong id="total-students">0</strong></article>
+                <article class="stat-card"><span>📚</span><p>My Subjects</p><strong id="total-subjects">0</strong></article>
+                <article class="stat-card"><span>📝</span><p>Attendance Records</p><strong id="total-records">0</strong></article>
+                <article class="stat-card"><span>📅</span><p>Classes Today</p><strong id="classes-today">0</strong></article>
+            </div>
+            <div class="content-card">
+                <h2>My Teaching Subjects</h2>
+                <div id="dashboard-subjects" class="subject-list"></div>
+            </div>
+            <div class="content-card">
+                <h2>Recent Attendance Activity</h2>
+                <div id="recent-activity"><p class="muted">No attendance has been marked yet.</p></div>
+            </div>
+        </section>
+
+        <section id="attendance" class="page-section" hidden>
+            <div class="section-heading">
+                <div><h1>Mark Attendance</h1><p>Select a subject and date, then update each student's attendance.</p></div>
+            </div>
+            <div class="content-card">
+                <div class="form-row">
+                    <label>Subject
+                        <select id="attendance-subject"></select>
+                    </label>
+                    <label>Date
+                        <input type="date" id="attendance-date">
+                    </label>
+                </div>
+                <div class="table-wrap">
+                    <table>
+                        <thead><tr><th>Student ID</th><th>Student Name</th><th>Department</th><th>Semester</th><th>Attendance Status</th></tr></thead>
+                        <tbody id="attendance-student-list"></tbody>
+                    </table>
+                </div>
+                <div class="actions"><button class="primary-btn" id="save-attendance">Save Attendance</button><span id="attendance-message" class="success-message" hidden></span></div>
+            </div>
+        </section>
+
+        <section id="students" class="page-section" hidden>
+            <div class="section-heading">
+                <div><h1>Students</h1><p>View the students assigned to your subjects.</p></div>
+                <div class="count-box">Total Students <strong id="student-count">0</strong></div>
+            </div>
+            <div class="search-box"><span>🔍</span><input type="text" id="student-search" placeholder="Search by name, student ID or department..."></div>
+            <div class="table-wrap">
+                <table>
+                    <thead><tr><th>Student ID</th><th>Name</th><th>Email</th><th>Department</th><th>Semester</th></tr></thead>
+                    <tbody id="students-table"></tbody>
+                </table>
+            </div>
+        </section>
+
+        <section id="reports" class="page-section" hidden>
+            <div class="section-heading"><div><h1>Attendance Reports</h1><p>Check attendance records for your subjects.</p></div></div>
+            <div class="content-card">
+                <div class="form-row">
+                    <label>Subject<select id="report-subject"><option value="all">All Subjects</option></select></label>
+                    <label>From Date<input type="date" id="report-from"></label>
+                    <label>To Date<input type="date" id="report-to"></label>
+                    <button class="primary-btn" id="filter-report">Apply Filter</button>
+                    <button class="secondary-btn" id="print-report">Print Report</button>
+                </div>
+                <div class="stats-grid report-stats">
+                    <article class="stat-card"><p>Present</p><strong id="report-present">0</strong></article>
+                    <article class="stat-card"><p>Absent</p><strong id="report-absent">0</strong></article>
+                    <article class="stat-card"><p>Late</p><strong id="report-late">0</strong></article>
+                </div>
+                <p id="report-summary" class="muted">Apply a filter to view attendance records.</p>
+            </div>
+            <div class="table-wrap">
+                <table>
+                    <thead><tr><th>Date</th><th>Subject</th><th>Student ID</th><th>Student Name</th><th>Status</th></tr></thead>
+                    <tbody id="report-table"></tbody>
+                </table>
+            </div>
+        </section>
+
+        <section id="profile" class="page-section" hidden>
+            <div class="section-heading"><div><h1>My Profile</h1><p>View and update your teacher information.</p></div></div>
+            <div class="content-card profile-card">
+                <div class="profile-avatar">👨‍🏫</div>
+                <form id="profile-form">
+                    <label>Teacher ID<input type="text" id="profile-id" value="T001" readonly></label>
+                    <label>Full Name<input type="text" id="profile-name" value="Mr. Roy" required></label>
+                    <label>Email Address<input type="email" id="profile-email" value="roy@example.com" required></label>
+                    <label>Department<input type="text" id="profile-department" value="BCA" required></label>
+                    <label>Designation<input type="text" id="profile-designation" value="Assistant Professor" required></label>
+                    <button class="primary-btn" type="submit">Update Profile</button>
+                    <p id="profile-message" class="success-message" hidden></p>
+                </form>
+            </div>
+        </section>
+
+        <section id="logout" class="page-section" hidden>
+            <div class="logout-card">
+                <div class="logout-icon">↪</div>
+                <h1>Log Out</h1>
+                <p>Are you sure you want to log out of your teacher account?</p>
+                <div class="actions center-actions"><button class="primary-btn" id="confirm-logout">Yes, Log Out</button><button class="secondary-btn" id="cancel-logout">Cancel</button></div>
+                <p id="logout-message" class="success-message" hidden></p>
+            </div>
+        </section>
+    </main>
+    <script src="teacher.js"></script>
+</body>
+</html>

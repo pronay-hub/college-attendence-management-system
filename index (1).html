@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>College Attendance Tracker log-in</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body> 
+    <div class="main-box">
+                <div class="left">
+            <div class="left-top">
+                <div class="cap">🎓</div>
+                <h1>College<br>Attendance Tracker</h1>
+                <p>Track • Manage • Improve</p>
+            </div>
+            <img src="https://studyinternational.com/wp-content/uploads/2025/12/000_9nb6he-var-1-768x512.jpg" class="college-img">
+            <div class="bottom-text">
+                Smart Attendance Management for a<br>Better Academic Future
+            </div>
+        </div>
+        <div class="right">
+            <form>
+                <h1 id="welcome-message">Welcome!</h1>
+                <h2 id="login-message">Log in to your account</h2>
+                
+                <label for="username">👤 Username:</label>
+                <input type="text" id="username" placeholder="Enter your username" required>
+
+                <label for="password">🔐 Password:</label>
+                <input type="password" id="password" placeholder="Enter your password" required>
+
+                <label for="role">👤 Role:</label>
+                <select id="role" required>
+                    <option value="" disabled selected>Select your role</option>
+                    <option value="admin">Admin</option>
+                    <option value="Teacher">Teacher</option>
+                    <option value="student">Student</option>
+                </select>
+
+                <button type="submit">Log in</button>
+                
+                <h6>
+                   <span class="first"> Don't have an account?</span>
+                   <span class="second">contact with admin</span>
+                </h6>
+            </form>
+        </div>
+
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,889 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Section</title>
+
+    <link rel="stylesheet" href="student.css">
+</head>
+
+<body>
+    <section id="side-bar">
+        <div id="logo-bar">
+            <h2 id="logo">College Attendance Management <br>System</h2>
+            <nav id="nav-bar">
+                <a id="dashboard-link" href="#dashboard">Dashboard</a>
+                <a id="subjects-link" href="#subjects">Subjects</a>
+                <a id="attendance-link"     href="#attendance"> Attendance </a>
+                <a id="reports-link"        href="#reports">Reports</a>
+                <a id="profile-link"        href="#profile"> Profile</a>
+                <a id="logout-link"        href="#logout">Logout</a>
+            </nav>
+        </div>
+    </section>
+    <section id="dashboard">
+
+    <div id="full-dashboard">
+
+        <div id="dashboard-header">
+            <h1>Student Dashboard</h1>
+
+            <div id="header-right">
+                <span id="notification">🔔</span>
+                <span id="student-name">👤 Pronay</span>
+            </div>
+        </div>
+
+        <div id="welcome-section">
+            <h2>Good Morning, Pronay 👋</h2>
+            <p>Here's your attendance overview.</p>
+        </div>
+
+    </div>
+</section>
+  <!-- SUBJECTS SECTION -->
+<section id="subjects">
+
+    <div id="subjects-container">
+
+        <div class="subjects-header">
+            <div>
+                <h1>My Subjects</h1>
+                <p>Manage your enrolled subjects and track attendance.</p>
+            </div>
+
+            <div class="subject-count">
+                <span>Enrolled Subjects</span>
+                <strong id="total-subjects">6</strong>
+            </div>
+        </div>
+
+        <!-- SEARCH -->
+        <div class="subjects-search">
+            <span>🔍</span>
+            <input
+                type="text"
+                id="subject-search"
+                placeholder="Search subjects or faculty..."
+            >
+        </div>
+
+        <!-- SUBJECT CARDS -->
+        <div id="subject-cards">
+
+            <article class="subject-card"
+                data-name="Data Structures"
+                data-code="BCA30002"
+                data-faculty="Mr. Roy"
+                data-present="18"
+                data-total="20">
+
+                <div class="subject-card-top">
+                    <div class="subject-icon">📚</div>
+                    <span class="status good-status">● Good</span>
+                </div>
+
+                <h2>Data Structures</h2>
+                <p class="subject-code">BCA30002</p>
+
+                <div class="subject-details">
+                    <div>
+                        <span>Faculty</span>
+                        <strong>Mr. Roy</strong>
+                    </div>
+                    <div>
+                        <span>Classes attended</span>
+                        <strong>18 / 20</strong>
+                    </div>
+                </div>
+
+                <div class="attendance-title">
+                    <span>Attendance</span>
+                    <strong>90%</strong>
+                </div>
+
+                <div class="progress-bar">
+                    <div class="progress good-progress" style="width: 90%"></div>
+                </div>
+
+                <button type="button" class="view-details">View Details →</button>
+            </article>
+
+
+            <article class="subject-card"
+                data-name="JavaScript"
+                data-code="BCA30003"
+                data-faculty="Ms. Sen"
+                data-present="16"
+                data-total="20">
+
+                <div class="subject-card-top">
+                    <div class="subject-icon">💻</div>
+                    <span class="status good-status">● Good</span>
+                </div>
+
+                <h2>JavaScript</h2>
+                <p class="subject-code">BCA30003</p>
+
+                <div class="subject-details">
+                    <div>
+                        <span>Faculty</span>
+                        <strong>Ms. Sen</strong>
+                    </div>
+                    <div>
+                        <span>Classes attended</span>
+                        <strong>16 / 20</strong>
+                    </div>
+                </div>
+
+                <div class="attendance-title">
+                    <span>Attendance</span>
+                    <strong>80%</strong>
+                </div>
+
+                <div class="progress-bar">
+                    <div class="progress good-progress" style="width: 80%"></div>
+                </div>
+
+                <button type="button" class="view-details">View Details →</button>
+            </article>
+
+
+            <article class="subject-card"
+                data-name="C Programming"
+                data-code="BCA30004"
+                data-faculty="Mr. Das"
+                data-present="17"
+                data-total="20">
+
+                <div class="subject-card-top">
+                    <div class="subject-icon">⚙️</div>
+                    <span class="status good-status">● Good</span>
+                </div>
+
+                <h2>C Programming</h2>
+                <p class="subject-code">BCA30004</p>
+
+                <div class="subject-details">
+                    <div>
+                        <span>Faculty</span>
+                        <strong>Mr. Das</strong>
+                    </div>
+                    <div>
+                        <span>Classes attended</span>
+                        <strong>17 / 20</strong>
+                    </div>
+                </div>
+
+                <div class="attendance-title">
+                    <span>Attendance</span>
+                    <strong>85%</strong>
+                </div>
+
+                <div class="progress-bar">
+                    <div class="progress good-progress" style="width: 85%"></div>
+                </div>
+
+                <button type="button" class="view-details">View Details →</button>
+            </article>
+
+
+            <article class="subject-card"
+                data-name="Vedic Mathematics"
+                data-code="BCA30001"
+                data-faculty="Dr. Sen"
+                data-present="15"
+                data-total="20">
+
+                <div class="subject-card-top">
+                    <div class="subject-icon">📐</div>
+                    <span class="status warning-status">● Warning</span>
+                </div>
+
+                <h2>Vedic Mathematics</h2>
+                <p class="subject-code">BCA30001</p>
+
+                <div class="subject-details">
+                    <div>
+                        <span>Faculty</span>
+                        <strong>Dr. Sen</strong>
+                    </div>
+                    <div>
+                        <span>Classes attended</span>
+                        <strong>15 / 20</strong>
+                    </div>
+                </div>
+
+                <div class="attendance-title">
+                    <span>Attendance</span>
+                    <strong>75%</strong>
+                </div>
+
+                <div class="progress-bar">
+                    <div class="progress warning-progress" style="width: 75%"></div>
+                </div>
+
+                <button type="button" class="view-details">View Details →</button>
+            </article>
+
+
+            <article class="subject-card"
+                data-name="Artificial Intelligence"
+                data-code="BCA30005"
+                data-faculty="Mr. Sharma"
+                data-present="14"
+                data-total="20">
+
+                <div class="subject-card-top">
+                    <div class="subject-icon">🤖</div>
+                    <span class="status low-status">● Low</span>
+                </div>
+
+                <h2>Artificial Intelligence</h2>
+                <p class="subject-code">BCA30005</p>
+
+                <div class="subject-details">
+                    <div>
+                        <span>Faculty</span>
+                        <strong>Mr. Sharma</strong>
+                    </div>
+                    <div>
+                        <span>Classes attended</span>
+                        <strong>14 / 20</strong>
+                    </div>
+                </div>
+
+                <div class="attendance-title">
+                    <span>Attendance</span>
+                    <strong>70%</strong>
+                </div>
+
+                <div class="progress-bar">
+                    <div class="progress low-progress" style="width: 70%"></div>
+                </div>
+
+                <button type="button" class="view-details">View Details →</button>
+            </article>
+
+
+            <article class="subject-card"
+                data-name="Web Development"
+                data-code="BCA30006"
+                data-faculty="Ms. Roy"
+                data-present="19"
+                data-total="20">
+
+                <div class="subject-card-top">
+                    <div class="subject-icon">🌐</div>
+                    <span class="status good-status">● Good</span>
+                </div>
+
+                <h2>Web Development</h2>
+                <p class="subject-code">BCA30006</p>
+
+                <div class="subject-details">
+                    <div>
+                        <span>Faculty</span>
+                        <strong>Ms. Roy</strong>
+                    </div>
+                    <div>
+                        <span>Classes attended</span>
+                        <strong>19 / 20</strong>
+                    </div>
+                </div>
+
+                <div class="attendance-title">
+                    <span>Attendance</span>
+                    <strong>95%</strong>
+                </div>
+
+                <div class="progress-bar">
+                    <div class="progress good-progress" style="width: 95%"></div>
+                </div>
+
+                <button type="button" class="view-details">View Details →</button>
+            </article>
+
+        </div>
+
+        <p id="no-subjects" hidden>No subjects found.</p>
+
+    </div>
+</section>
+
+<!-- ATTENDANCE SECTION -->
+<section id="attendance">
+
+    <div id="attendance-container">
+
+        <div class="attendance-header">
+            <div>
+                <h1>My Attendance</h1>
+                <p>Track your attendance and class records.</p>
+            </div>
+
+            <select id="attendance-filter">
+                <option value="all">All Records</option>
+                <option value="Present">Present</option>
+                <option value="Absent">Absent</option>
+            </select>
+        </div>
+
+        <!-- SUMMARY CARDS -->
+        <div class="attendance-summary">
+
+            <div class="attendance-card">
+                <div class="attendance-card-top">
+                    <span>Total Classes</span>
+                    <span class="attendance-icon blue-icon">📚</span>
+                </div>
+                <h2 id="total-classes">120</h2>
+                <p>Classes conducted</p>
+            </div>
+
+            <div class="attendance-card">
+                <div class="attendance-card-top">
+                    <span>Present</span>
+                    <span class="attendance-icon green-icon">✓</span>
+                </div>
+                <h2 id="present-classes">99</h2>
+                <p>Classes attended</p>
+            </div>
+
+            <div class="attendance-card">
+                <div class="attendance-card-top">
+                    <span>Absent</span>
+                    <span class="attendance-icon red-icon">✕</span>
+                </div>
+                <h2 id="absent-classes">21</h2>
+                <p>Classes missed</p>
+            </div>
+
+            <div class="attendance-card">
+                <div class="attendance-card-top">
+                    <span>Attendance Rate</span>
+                    <span class="attendance-icon purple-icon">%</span>
+                </div>
+                <h2 id="attendance-percentage">82.5%</h2>
+                <p>Overall attendance</p>
+            </div>
+
+        </div>
+
+        <!-- ATTENDANCE PROGRESS -->
+        <div class="attendance-progress-card">
+            <div class="progress-heading">
+                <div>
+                    <h2>Attendance Progress</h2>
+                    <p>Your overall attendance performance</p>
+                </div>
+                <strong>82.5%</strong>
+            </div>
+
+            <div class="attendance-track">
+                <div class="attendance-fill" style="width: 82.5%"></div>
+            </div>
+
+            <div class="progress-footer">
+                <span>0%</span>
+                <span>Required attendance: 75%</span>
+                <span>100%</span>
+            </div>
+        </div>
+
+        <!-- ATTENDANCE HISTORY -->
+        <div class="attendance-history">
+
+            <div class="history-heading">
+                <div>
+                    <h2>Attendance History</h2>
+                    <p>View your recent class records.</p>
+                </div>
+
+                <input
+                    type="search"
+                    id="attendance-search"
+                    placeholder="Search subject..."
+                >
+            </div>
+
+            <div class="attendance-table-wrapper">
+                <table class="attendance-table">
+                    <thead>
+                        <tr>
+                            <th>Date</th>
+                            <th>Subject</th>
+                            <th>Class Time</th>
+                            <th>Status</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="attendance-records">
+                        <tr>
+                            <td>09 Oct 2026</td>
+                            <td>Data Structures</td>
+                            <td>10:00 AM</td>
+                            <td><span class="attendance-status present">Present</span></td>
+                        </tr>
+
+                        <tr>
+                            <td>08 Oct 2026</td>
+                            <td>JavaScript</td>
+                            <td>11:00 AM</td>
+                            <td><span class="attendance-status present">Present</span></td>
+                        </tr>
+
+                        <tr>
+                            <td>07 Oct 2026</td>
+                            <td>C Programming</td>
+                            <td>12:00 PM</td>
+                            <td><span class="attendance-status absent">Absent</span></td>
+                        </tr>
+
+                        <tr>
+                            <td>06 Oct 2026</td>
+                            <td>Vedic Mathematics</td>
+                            <td>02:00 PM</td>
+                            <td><span class="attendance-status present">Present</span></td>
+                        </tr>
+
+                        <tr>
+                            <td>05 Oct 2026</td>
+                            <td>Artificial Intelligence</td>
+                            <td>03:00 PM</td>
+                            <td><span class="attendance-status absent">Absent</span></td>
+                        </tr>
+
+                        <tr>
+                            <td>04 Oct 2026</td>
+                            <td>Web Development</td>
+                            <td>10:00 AM</td>
+                            <td><span class="attendance-status present">Present</span></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <p id="attendance-empty" hidden>No attendance records found.</p>
+
+        </div>
+
+    </div>
+</section>
+
+<!-- REPORTS SECTION -->
+<section id="reports">
+    <div id="reports-container">
+
+        <!-- HEADER -->
+        <div class="reports-header">
+            <div>
+                <h1>Attendance Reports</h1>
+                <p>Analyze your attendance and academic progress.</p>
+            </div>
+
+            <button id="download-report" type="button">
+                ↓ Download Report
+            </button>
+        </div>
+
+        <!-- DATE FILTER -->
+        <div class="report-filter">
+            <div>
+                <label for="report-from">From Date</label>
+                <input type="date" id="report-from" value="2026-10-01">
+            </div>
+
+            <div>
+                <label for="report-to">To Date</label>
+                <input type="date" id="report-to" value="2026-10-10">
+            </div>
+
+            <button id="apply-report-filter" type="button">
+                Apply Filter
+            </button>
+        </div>
+
+        <!-- SUMMARY -->
+        <div class="report-summary">
+
+            <div class="report-card">
+                <div class="report-card-top">
+                    <span>Total Classes</span>
+                    <span class="report-icon report-blue">📚</span>
+                </div>
+                <h2 id="report-total">120</h2>
+                <p>Classes conducted</p>
+            </div>
+
+            <div class="report-card">
+                <div class="report-card-top">
+                    <span>Present</span>
+                    <span class="report-icon report-green">✓</span>
+                </div>
+                <h2 id="report-present">99</h2>
+                <p>Classes attended</p>
+            </div>
+
+            <div class="report-card">
+                <div class="report-card-top">
+                    <span>Absent</span>
+                    <span class="report-icon report-red">✕</span>
+                </div>
+                <h2 id="report-absent">21</h2>
+                <p>Classes missed</p>
+            </div>
+
+            <div class="report-card">
+                <div class="report-card-top">
+                    <span>Attendance Rate</span>
+                    <span class="report-icon report-purple">%</span>
+                </div>
+                <h2 id="report-percentage">82.5%</h2>
+                <p>Overall attendance</p>
+            </div>
+
+        </div>
+
+        <!-- ATTENDANCE ANALYSIS -->
+        <div class="report-panel">
+            <div class="report-panel-heading">
+                <div>
+                    <h2>Attendance Analysis</h2>
+                    <p>Present vs absent classes</p>
+                </div>
+            </div>
+
+            <div class="analysis-content">
+                <div class="analysis-stat">
+                    <span class="analysis-dot present-dot"></span>
+                    <span>Present</span>
+                    <strong id="analysis-present">99 classes</strong>
+                </div>
+
+                <div class="analysis-track">
+                    <div id="present-bar" class="analysis-fill present-fill"
+                         style="width: 82.5%"></div>
+                </div>
+
+                <div class="analysis-stat">
+                    <span class="analysis-dot absent-dot"></span>
+                    <span>Absent</span>
+                    <strong id="analysis-absent">21 classes</strong>
+                </div>
+
+                <div class="analysis-track">
+                    <div id="absent-bar" class="analysis-fill absent-fill"
+                         style="width: 17.5%"></div>
+                </div>
+            </div>
+        </div>
+
+        <!-- SUBJECT-WISE REPORT -->
+        <div class="report-panel subject-report-panel">
+            <div class="report-panel-heading">
+                <div>
+                    <h2>Subject-wise Report</h2>
+                    <p>Attendance performance for each subject</p>
+                </div>
+            </div>
+
+            <div class="report-table-wrapper">
+                <table class="report-table">
+                    <thead>
+                        <tr>
+                            <th>Subject</th>
+                            <th>Classes</th>
+                            <th>Attendance</th>
+                            <th>Progress</th>
+                            <th>Status</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="report-subjects">
+                        <tr data-subject="Data Structures"
+                            data-present="18" data-total="20">
+                            <td>Data Structures</td>
+                            <td>18 / 20</td>
+                            <td>90%</td>
+                            <td><div class="report-progress">
+                                <div style="width:90%"></div>
+                            </div></td>
+                            <td><span class="report-badge report-good">Good</span></td>
+                        </tr>
+
+                        <tr data-subject="JavaScript"
+                            data-present="16" data-total="20">
+                            <td>JavaScript</td>
+                            <td>16 / 20</td>
+                            <td>80%</td>
+                            <td><div class="report-progress">
+                                <div style="width:80%"></div>
+                            </div></td>
+                            <td><span class="report-badge report-good">Good</span></td>
+                        </tr>
+
+                        <tr data-subject="C Programming"
+                            data-present="17" data-total="20">
+                            <td>C Programming</td>
+                            <td>17 / 20</td>
+                            <td>85%</td>
+                            <td><div class="report-progress">
+                                <div style="width:85%"></div>
+                            </div></td>
+                            <td><span class="report-badge report-good">Good</span></td>
+                        </tr>
+
+                        <tr data-subject="Vedic Mathematics"
+                            data-present="15" data-total="20">
+                            <td>Vedic Mathematics</td>
+                            <td>15 / 20</td>
+                            <td>75%</td>
+                            <td><div class="report-progress">
+                                <div style="width:75%"></div>
+                            </div></td>
+                            <td><span class="report-badge report-warning">Warning</span></td>
+                        </tr>
+
+                        <tr data-subject="Artificial Intelligence"
+                            data-present="14" data-total="20">
+                            <td>Artificial Intelligence</td>
+                            <td>14 / 20</td>
+                            <td>70%</td>
+                            <td><div class="report-progress">
+                                <div style="width:70%"></div>
+                            </div></td>
+                            <td><span class="report-badge report-low">Low</span></td>
+                        </tr>
+
+                        <tr data-subject="Web Development"
+                            data-present="19" data-total="20">
+                            <td>Web Development</td>
+                            <td>19 / 20</td>
+                            <td>95%</td>
+                            <td><div class="report-progress">
+                                <div style="width:95%"></div>
+                            </div></td>
+                            <td><span class="report-badge report-good">Good</span></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <p id="report-message" role="status" hidden></p>
+        </div>
+
+    </div>
+</section>
+
+<!-- PROFILE SECTION -->
+<section id="profile">
+    <div id="profile-container">
+
+        <div class="profile-header">
+            <div>
+                <h1>My Profile</h1>
+                <p>Manage your personal information and account settings.</p>
+            </div>
+            <span class="profile-account-status">● Active Student</span>
+        </div>
+
+        <!-- PROFILE CARD -->
+        <div class="profile-layout">
+
+            <div class="profile-card">
+                <div class="profile-cover"></div>
+
+                <div class="profile-avatar">
+                    <img
+                        id="profile-image"
+                        src="WhatsApp Image 2026-02-09 at 2,14,50 PM-Picsart-AiImageEnhancer.jpg"
+                        alt="Student profile picture"
+                    >
+                </div>
+
+                <h2 id="profile-display-name">Pronay Gaine</h2>
+                <p class="profile-role">BCA Student</p>
+
+                <div class="profile-divider"></div>
+
+                <div class="profile-quick-info">
+                    <div>
+                        <span>Student ID</span>
+                        <strong id="profile-display-id">BCA2026001</strong>
+                    </div>
+                    <div>
+                        <span>Department</span>
+                        <strong>Computer Applications</strong>
+                    </div>
+                    <div>
+                        <span>Semester</span>
+                        <strong>3rd Semester</strong>
+                    </div>
+                </div>
+
+                <label for="profile-upload" class="profile-upload-button">
+                    📷 Change Photo
+                </label>
+                <input type="file" id="profile-upload"
+                       accept="image/*" hidden>
+            </div>
+
+            <!-- PERSONAL INFORMATION -->
+            <div class="profile-details-card">
+                <div class="profile-section-heading">
+                    <div>
+                        <h2>Personal Information</h2>
+                        <p>Update your student details below.</p>
+                    </div>
+
+                    <button id="edit-profile" type="button">
+                        ✏️ Edit Profile
+                    </button>
+                </div>
+
+                <form id="profile-form">
+
+                    <div class="profile-form-grid">
+
+                        <div class="profile-field">
+                            <label for="profile-name">Full Name</label>
+                            <input id="profile-name" name="name"
+                                   type="text" value="Pronay Gaine"
+                                   disabled required>
+                        </div>
+
+                        <div class="profile-field">
+                            <label for="profile-student-id">Student ID</label>
+                            <input id="profile-student-id"
+                                   name="studentId" type="text"
+                                   value="BCA2026001" disabled>
+                        </div>
+
+                        <div class="profile-field">
+                            <label for="profile-email">Email Address</label>
+                            <input id="profile-email" name="email"
+                                   type="email"
+                                   placeholder="your@email.com"
+                                   disabled required>
+                        </div>
+
+                        <div class="profile-field">
+                            <label for="profile-phone">Phone Number</label>
+                            <input id="profile-phone" name="phone"
+                                   type="tel"
+                                   placeholder="Enter phone number"
+                                   disabled>
+                        </div>
+
+                        <div class="profile-field">
+                            <label for="profile-course">Course</label>
+                            <input id="profile-course" name="course"
+                                   type="text" value="BCA"
+                                   disabled>
+                        </div>
+
+                        <div class="profile-field">
+                            <label for="profile-semester">Semester</label>
+                            <select id="profile-semester" name="semester"
+                                    disabled>
+                                <option>1st Semester</option>
+                                <option>2nd Semester</option>
+                                <option selected>3rd Semester</option>
+                                <option>4th Semester</option>
+                                <option>5th Semester</option>
+                                <option>6th Semester</option>
+                            </select>
+                        </div>
+
+                        <div class="profile-field profile-full-width">
+                            <label for="profile-address">Address</label>
+                            <textarea id="profile-address" name="address"
+                                      rows="3"
+                                      placeholder="Enter your address"
+                                      disabled></textarea>
+                        </div>
+
+                    </div>
+
+                    <div id="profile-actions" hidden>
+                        <button id="cancel-profile" type="button"
+                                class="profile-cancel-button">
+                            Cancel
+                        </button>
+                        <button type="submit"
+                                class="profile-save-button">
+                            Save Changes
+                        </button>
+                    </div>
+
+                    <p id="profile-message" role="status" hidden></p>
+
+                </form>
+            </div>
+
+        </div>
+
+        <!-- ACCOUNT SECURITY -->
+        <div class="profile-security-card">
+            <div>
+                <h2>Account Security</h2>
+                <p>Change your password to keep your account secure.</p>
+            </div>
+
+            <form id="password-form">
+                <div class="profile-form-grid">
+
+                    <div class="profile-field">
+                        <label for="current-password">Current Password</label>
+                        <input type="password" id="current-password"
+                               placeholder="Enter current password"
+                               required>
+                    </div>
+
+                    <div class="profile-field">
+                        <label for="new-password">New Password</label>
+                        <input type="password" id="new-password"
+                               placeholder="Enter new password"
+                               minlength="8" required>
+                    </div>
+
+                </div>
+
+                <button type="submit" class="profile-save-button">
+                    Update Password
+                </button>
+
+                <p id="password-message" role="status" hidden></p>
+            </form>
+        </div>
+
+    </div>
+</section>
+
+<!-- Logout Section -->
+<section id="logout" class="logout-section">
+    <div class="logout-card">
+        <div class="logout-icon">🚪</div>
+
+        <h2>Logout</h2>
+        <p>Are you sure you want to log out of your account?</p>
+
+        <div class="logout-buttons">
+            <button id="cancel-logout" class="cancel-btn">
+                Cancel
+            </button>
+
+            <button id="confirm-logout" class="logout-btn">
+                Yes, Logout
+            </button>
+        </div>
+    </div>
+</section>
+
+ <script src="student.js"></script>
+ 
+</body>
+</html>

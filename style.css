@@ -1,0 +1,83 @@
+*{box-sizing: border-box; margin:0; padding:0; font-family: Arial, sans-serif;}
+
+body{
+    background: #eef4fb;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.main-box{ 
+    display: flex; 
+    width: 900px;
+    max-width: 100%;
+    background: white;
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 15px 40px gray;
+
+}
+.left{
+  width: 46%;
+  background: #0e3263;
+  color: white;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  text-align: center;
+}
+.left-top{ padding: 40px 20px; }
+.cap{ font-size: 65px; }
+.left-top h1{ font-size: 32px; line-height: 1.2; margin-top: 10px;}
+.left-top p{ margin-top: 15px; letter-spacing: 1px; font-size: 14px; opacity: 0.9;}
+.college-img{ width: 100%; height: 280px; object-fit: cover; opacity: 0.85; display: block;}
+.bottom-text{ background: #0a2752; padding: 18px; font-size: 11px; line-height: 1.5;}
+.right{
+    width: 54%;
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+form {
+    width: 100%;
+    max-width: 350px;
+    padding: 30px;
+    border: 1px solid #e5e7eb;
+    border-radius: 12px;
+    box-shadow: 0 0 15px rgba(0,0,0,0.05);
+}
+#welcome-message{ color: #0e3263; font-size: 26px;}
+#login-message{ font-size: 16px; color: gray; margin-bottom: 20px; font-weight: normal;}
+label { display:block; margin-bottom: 6px; margin-top: 12px; font-size: 14px; font-weight: 600;}
+input, select {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #d1d5db;
+    border-radius: 10px;
+    outline: none;
+}
+input:focus, select:focus{ border-color: #2563eb; }
+button {
+    display: block;
+    width: 100%;
+    margin: 20px auto;
+    padding: 12px;
+    border-radius: 10px;
+    background-color: #1961f4;
+    color: white;
+    border: none;
+    font-weight: bold;
+    cursor: pointer;
+}
+button:hover { background-color: #0a2752; }
+h6{ text-align: center; margin-top: 10px; font-weight: normal;}
+.first{ color: gray; }
+.second{ color:#0e3263; font-weight: bold;}
+
+@media(max-width: 768px){
+    .main-box{ flex-direction: column;}
+    .left, .right{ width: 100%;}
+}
