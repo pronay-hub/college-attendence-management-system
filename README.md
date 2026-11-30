@@ -78,7 +78,7 @@ It aims to reduce manual attendance management and provide a simple interface fo
 ---
 
 ## CONTRIBUTIOR
-PRONAY GAINE,PRIYANI GHOSH
+PRONAY GAINE,PRIYANI GHOSH, PROLAY SADHUKHAN 
 
 
 ---
